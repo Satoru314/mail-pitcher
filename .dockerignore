@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+test-results
+playwright-report
+tsconfig.tsbuildinfo
+.env
+.env.local
+npm-debug.log*
+Dockerfile
+.dockerignore
